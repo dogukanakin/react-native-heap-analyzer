@@ -1,0 +1,29 @@
+{
+  "name": "react-native-heap-analyzer",
+  "version": "1.0.0",
+  "description": "React Native heap snapshot analyzer for memory leak detection",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "analyze": "ts-node index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "react-native",
+    "heap",
+    "memory-leak",
+    "hermes",
+    "heap-snapshot",
+    "performance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
